@@ -27,15 +27,6 @@ resource "azurerm_resource_group" "iac11-resourcegroup" {
   }
 }
 
-resource "azurerm_resource_group" "iac11-rgtest" {
-  name     = "iac11-tfcloudtest"
-  location = var.rg_location
-
-  tags = {
-    batch = "iac10"
-
-  }
-}
 
 
 ## Drift detection
@@ -45,6 +36,7 @@ resource "azurerm_resource_group" "iac11-rgtest" {
 #compare
 
 #iac11-tf-rg  ===> iac11-tf-rg1 
+
 
 
 
